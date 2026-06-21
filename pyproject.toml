@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-endpoints-directory"
+version = "0.4.0"
+description = "Free & Open LLM API Endpoints Directory — a catalog of OpenAI-SDK-compatible LLM providers with discovery, scanning, and reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["llm", "openai", "api", "endpoints", "directory", "free", "discovery"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "httpx>=0.27.0",
+    "openai>=1.30.0",
+    "rich>=13.7.0",
+    "pydantic>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "tenacity>=8.2.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/text-generation-ai-llm-tools-endpoints-api-list-repository"
+
+[tool.setuptools]
+py-modules = ["__version__", "config", "providers", "report_generator", "scanner", "main"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["adapters*", "agents*", "discovery*", "plugins*", "search*", "tools*"]
