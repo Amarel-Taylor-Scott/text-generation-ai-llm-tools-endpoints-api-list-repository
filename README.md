@@ -1,7 +1,7 @@
 # Free & Open LLM API Endpoints Directory
 
 <p align="center">
-  <a href="https://github.com/TaylorAmarelTech/text-generation-ai-llm-tools-endpoints-api-list-repository/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/version-0.4.0-orange.svg" alt="Version: 0.4.0">
   <img src="https://img.shields.io/badge/providers-58-brightgreen.svg" alt="Providers: 58">
@@ -1029,6 +1029,18 @@ python main.py discover
 
 ---
 
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- **Continuous `0-100%` Analog Confidence Calibration (`70%` Default Usable Confidence)**: Combine `scanner.py` endpoint availability, TTFT/throughput benchmarks, and multi-provider `CascadeClient` agreement onto a continuous `0-100%` (`0-100`) Analog Confidence and Epistemic Contention scale centered on **`70%` (`70/100`) Default Usable Confidence** - retaining rate-limited, trial-credit, or cross-model contested responses in the analog manifold with their exact `0-100` score rather than collapsing provider routing into opaque binary gates.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`) with continuous `0-100` Analog Confidence, Signal Strength, and Epistemic Contention calibration, SCD2 snapshot deltas, and zero-dependency STDIO + Streamable HTTP `/mcp/v1` MCP server.
+- **[GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Interactive browser playground exploring multi-silo `0-100` analog confidence and contention across open-source repositories.
+- **[GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain)**: Reference walkthrough fusing CodeGraph, DocGraph, and multi-provider LLM evaluation in an analog `0-100` Org Brain.
+- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Live grader scoring model outputs, retrieval context, and cross-provider epistemic contention on a continuous `0-100%` scale (`70%` Default Usable Confidence).
+- **[Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing)**: Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults with hosted remote MCP, vector search, and hybrid knowledge graphs.
+- Agent integration & citations: [SKILL.md](SKILL.md), [llms.txt](llms.txt), [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md), and [LICENSE](LICENSE).
+
+---
+
 ## Contributing
 
 Found a new free LLM endpoint? Provider changed their limits? Something broken? **Contributions welcome!**
@@ -1063,7 +1075,7 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for full guidelines. Quick version:
 
 ## License
 
-[MIT](https://github.com/TaylorAmarelTech/text-generation-ai-llm-tools-endpoints-api-list-repository/blob/main/LICENSE) -- use this however you want.
+[MIT](LICENSE) -- use this however you want.
 
 ---
 

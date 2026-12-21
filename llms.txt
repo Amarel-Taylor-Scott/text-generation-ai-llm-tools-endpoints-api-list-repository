@@ -1,0 +1,21 @@
+# text-generation-ai-llm-tools-endpoints-api-list-repository
+
+> Curated 58-provider LLM API endpoint directory and MIT Python toolkit featuring async health scanning, multi-provider `CascadeClient` failover, unified API adapters, cost/token calculators, and an OpenAI-compatible proxy server (`70%` Default Usable Confidence).
+
+## Core Files
+
+- [README.md](README.md): Categorized 7-tier provider directory, CascadeClient quickstart, CLI reference, and architecture diagram.
+- [providers.py](providers.py): Typed registry of 58 LLM API providers, endpoints, models, and quota notes.
+- [main.py](main.py): 11-subcommand CLI (`scan`, `report`, `list`, `discover`, `benchmark`, `models`, `export`, `compare`, `costs`, `tokens`, `proxy`).
+- [report_generator.py](report_generator.py): Markdown generator for `README.md`.
+- [SKILL.md](SKILL.md): Agent skill guide with CLI/Python quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): API compatibility, ReAct agent, and failover pattern attribution.
+- [LICENSE](LICENSE): MIT license.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Walkthrough of multi-silo CodeGraph, DocGraph, and multi-provider LLM calibration.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
